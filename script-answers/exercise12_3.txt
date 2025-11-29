@@ -1,0 +1,1084 @@
+Script started on Sat Nov 29 18:44:25 2025
+[1m[7m%[27m[1m[0m                                                                                                                                                                                                          
+ 
+
+[0m[27m[24m[Jmacbook@MacBooks-MacBook-Pro part12-containers-applications % [K[?2004hddocker start -i musing_williams[?2004l
+
+[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# sudo apt-get update
+[?2004l
+bash: sudo: command not found
+[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# apd t-get update
+[?2004l
+
+0% [Working]
+0% [Waiting for headers] [Waiting for headers]
+                                              
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+
+0% [Waiting for headers] [1 InRelease 990 B/126 kB 1%]
+0% [Waiting for headers] [1 InRelease 11.4 kB/126 kB 9%]
+                                                        
+Get:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+
+0% [2 InRelease 980 B/256 kB 0%] [1 InRelease 11.4 kB/126 kB 9%]
+0% [2 InRelease 7420 B/256 kB 3%] [1 InRelease 42.5 kB/126 kB 34%]
+0% [2 InRelease 29.3 kB/256 kB 11%] [1 InRelease 71.1 kB/126 kB 56%]
+                                                                    
+0% [2 InRelease 47.3 kB/256 kB 19%]
+0% [2 InRelease 58.9 kB/256 kB 23%]
+                                   
+Get:3 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1181 kB]
+
+0% [2 InRelease 79.5 kB/256 kB 31%] [3 Packages 2355 B/1181 kB 0%]
+0% [2 InRelease 143 kB/256 kB 56%] [3 Packages 60.8 kB/1181 kB 5%]
+0% [2 InRelease 185 kB/256 kB 72%] [3 Packages 139 kB/1181 kB 12%]
+0% [2 InRelease 185 kB/256 kB 72%] [3 Packages 389 kB/1181 kB 33%]
+                                                                  
+0% [3 Packages 389 kB/1181 kB 33%]
+0% [Waiting for headers] [3 Packages 389 kB/1181 kB 33%]
+                                                        
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+
+0% [4 InRelease 2268 B/126 kB 2%] [3 Packages 494 kB/1181 kB 42%]
+0% [4 InRelease 2268 B/126 kB 2%] [3 Packages 494 kB/1181 kB 42%]
+0% [4 InRelease 2268 B/126 kB 2%] [3 Packages 514 kB/1181 kB 43%]                                                                                                                         149 kB/s 3min 0s
+0% [Waiting for headers] [3 Packages 1099 kB/1181 kB 93%]                                                                                                                                149 kB/s 2min 55s
+0% [Waiting for headers] [3 Packages 1099 kB/1181 kB 93%]                                                                                                                                149 kB/s 3min 42s
+0% [Waiting for headers]                                                                                                                                                                 149 kB/s 3min 41s
+0% [3 Packages store 0 B] [Waiting for headers] [Waiting for headers]                                                                                                                    149 kB/s 3min 41s
+0% [Waiting for headers] [Waiting for headers]                                                                                                                                           149 kB/s 3min 41s
+                                                                                                                                                                                                          
+Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+
+0% [5 InRelease 4844 B/126 kB 4%] [Waiting for headers]                                                                                                                                  149 kB/s 3min 42s
+                                                                                                                                                                                                          
+Get:6 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [33.1 kB]
+
+0% [5 InRelease 40.9 kB/126 kB 32%] [6 Packages 2359 B/33.1 kB 7%]                                                                                                                       149 kB/s 3min 42s
+0% [5 InRelease 101 kB/126 kB 80%] [6 Packages 32.2 kB/33.1 kB 97%]                                                                                                                      149 kB/s 3min 41s
+0% [5 InRelease 101 kB/126 kB 80%]                                                                                                                                                       149 kB/s 3min 41s
+                                                                                                                                                                                                          
+Get:7 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2781 kB]
+
+0% [5 InRelease 101 kB/126 kB 80%] [7 Packages 34.6 kB/2781 kB 1%]                                                                                                                       149 kB/s 3min 41s
+0% [6 Packages store 0 B] [5 InRelease 101 kB/126 kB 80%] [7 Packages 53.2 kB/2781 kB 2%]                                                                                                149 kB/s 3min 41s
+0% [5 InRelease 101 kB/126 kB 80%] [7 Packages 82.3 kB/2781 kB 3%]                                                                                                                       149 kB/s 3min 40s
+0% [5 InRelease 101 kB/126 kB 80%] [7 Packages 206 kB/2781 kB 7%]                                                                                                                        149 kB/s 3min 40s
+0% [7 Packages 206 kB/2781 kB 7%]                                                                                                                                                        149 kB/s 3min 39s
+18% [Waiting for headers] [7 Packages 206 kB/2781 kB 7%]                                                                                                                                 149 kB/s 3min 40s
+                                                                                                                                                                                                          
+Get:8 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+
+18% [8 Packages 2333 B/19.3 MB 0%] [7 Packages 389 kB/2781 kB 14%]                                                                                                                       149 kB/s 3min 39s
+19% [8 Packages 4909 B/19.3 MB 0%] [7 Packages 525 kB/2781 kB 19%]                                                                                                                       149 kB/s 3min 38s
+19% [8 Packages 22.9 kB/19.3 MB 0%] [7 Packages 531 kB/2781 kB 19%]                                                                                                                      149 kB/s 3min 38s
+20% [8 Packages 48.7 kB/19.3 MB 0%] [7 Packages 882 kB/2781 kB 32%]                                                                                                                      149 kB/s 3min 35s
+20% [8 Packages 89.9 kB/19.3 MB 0%] [7 Packages 1084 kB/2781 kB 39%]                                                                                                                     149 kB/s 3min 33s
+21% [8 Packages 197 kB/19.3 MB 1%] [7 Packages 1230 kB/2781 kB 44%]                                                                                                                      149 kB/s 3min 32s
+22% [8 Packages 224 kB/19.3 MB 1%] [7 Packages 1630 kB/2781 kB 59%]                                                                                                                      149 kB/s 3min 29s
+22% [8 Packages 273 kB/19.3 MB 1%] [7 Packages 1630 kB/2781 kB 59%]                                                                                                                       460 kB/s 1min 7s
+23% [8 Packages 274 kB/19.3 MB 1%] [7 Packages 1894 kB/2781 kB 68%]                                                                                                                       460 kB/s 1min 7s
+23% [8 Packages 345 kB/19.3 MB 2%] [7 Packages 2040 kB/2781 kB 73%]                                                                                                                       460 kB/s 1min 6s
+23% [8 Packages 345 kB/19.3 MB 2%] [7 Packages 2201 kB/2781 kB 79%]                                                                                                                       460 kB/s 1min 6s
+24% [8 Packages 445 kB/19.3 MB 2%] [7 Packages 2281 kB/2781 kB 82%]                                                                                                                       460 kB/s 1min 6s
+24% [8 Packages 458 kB/19.3 MB 2%] [7 Packages 2458 kB/2781 kB 88%]                                                                                                                       460 kB/s 1min 5s
+25% [8 Packages 608 kB/19.3 MB 3%] [7 Packages 2610 kB/2781 kB 94%]                                                                                                                       460 kB/s 1min 4s
+25% [8 Packages 608 kB/19.3 MB 3%] [7 Packages 2696 kB/2781 kB 97%]                                                                                                                       460 kB/s 1min 4s
+25% [8 Packages 608 kB/19.3 MB 3%] [Waiting for headers]                                                                                                                                  460 kB/s 1min 4s
+                                                                                                                                                                                                          
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1687 kB]
+
+25% [8 Packages 608 kB/19.3 MB 3%] [9 Packages 71.5 kB/1687 kB 4%]                                                                                                                        460 kB/s 1min 4s
+25% [7 Packages store 0 B] [8 Packages 608 kB/19.3 MB 3%] [9 Packages 71.5 kB/1687 kB 4%]                                                                                                 460 kB/s 1min 4s
+26% [8 Packages 718 kB/19.3 MB 4%] [9 Packages 88.9 kB/1687 kB 5%]                                                                                                                        460 kB/s 1min 4s
+27% [8 Packages 757 kB/19.3 MB 4%] [9 Packages 343 kB/1687 kB 20%]                                                                                                                        460 kB/s 1min 3s
+27% [8 Packages 780 kB/19.3 MB 4%] [9 Packages 430 kB/1687 kB 25%]                                                                                                                        460 kB/s 1min 3s
+28% [8 Packages 877 kB/19.3 MB 5%] [9 Packages 535 kB/1687 kB 32%]                                                                                                                        460 kB/s 1min 2s
+28% [8 Packages 932 kB/19.3 MB 5%] [9 Packages 795 kB/1687 kB 47%]                                                                                                                        460 kB/s 1min 2s
+29% [8 Packages 977 kB/19.3 MB 5%] [9 Packages 925 kB/1687 kB 55%]                                                                                                                        439 kB/s 1min 4s
+29% [8 Packages 1013 kB/19.3 MB 5%] [9 Packages 961 kB/1687 kB 57%]                                                                                                                       439 kB/s 1min 4s
+30% [8 Packages 1028 kB/19.3 MB 5%] [9 Packages 1187 kB/1687 kB 70%]                                                                                                                      439 kB/s 1min 4s
+30% [8 Packages 1105 kB/19.3 MB 6%] [9 Packages 1405 kB/1687 kB 83%]                                                                                                                      439 kB/s 1min 3s
+30% [8 Packages 1203 kB/19.3 MB 6%] [9 Packages 1405 kB/1687 kB 83%]                                                                                                                      439 kB/s 1min 3s
+31% [8 Packages 1226 kB/19.3 MB 6%]                                                                                                                                                       439 kB/s 1min 2s
+31% [9 Packages store 0 B] [8 Packages 1226 kB/19.3 MB 6%]                                                                                                                                439 kB/s 1min 2s
+32% [8 Packages 1226 kB/19.3 MB 6%]                                                                                                                                                       439 kB/s 1min 2s
+32% [8 Packages 1244 kB/19.3 MB 6%]                                                                                                                                                       439 kB/s 1min 2s
+32% [8 Packages 1317 kB/19.3 MB 7%]                                                                                                                                                       439 kB/s 1min 2s
+32% [8 Packages 1384 kB/19.3 MB 7%]                                                                                                                                                       439 kB/s 1min 2s
+32% [8 Packages 1433 kB/19.3 MB 7%]                                                                                                                                                       439 kB/s 1min 1s
+32% [8 Packages 1518 kB/19.3 MB 8%]                                                                                                                                                       439 kB/s 1min 1s
+32% [8 Packages 1539 kB/19.3 MB 8%]                                                                                                                                                       439 kB/s 1min 1s
+33% [8 Packages 1593 kB/19.3 MB 8%]                                                                                                                                                       439 kB/s 1min 1s
+33% [8 Packages 1617 kB/19.3 MB 8%]                                                                                                                                                       221 kB/s 2min 2s
+33% [8 Packages 1651 kB/19.3 MB 9%]                                                                                                                                                       221 kB/s 2min 2s
+33% [8 Packages 1701 kB/19.3 MB 9%]                                                                                                                                                       221 kB/s 2min 1s
+33% [8 Packages 1740 kB/19.3 MB 9%]                                                                                                                                                       221 kB/s 2min 1s
+33% [8 Packages 1785 kB/19.3 MB 9%]                                                                                                                                                       221 kB/s 2min 1s
+33% [8 Packages 1797 kB/19.3 MB 9%]                                                                                                                                                       221 kB/s 2min 1s
+33% [8 Packages 1918 kB/19.3 MB 10%]                                                                                                                                                      221 kB/s 2min 0s
+33% [8 Packages 1967 kB/19.3 MB 10%]                                                                                                                                                      221 kB/s 2min 0s
+34% [8 Packages 2018 kB/19.3 MB 10%]                                                                                                                                                      221 kB/s 2min 0s
+34% [8 Packages 2077 kB/19.3 MB 11%]                                                                                                                                                      221 kB/s 2min 0s
+34% [8 Packages 2108 kB/19.3 MB 11%]                                                                                                                                                      221 kB/s 2min 0s
+34% [8 Packages 2143 kB/19.3 MB 11%]                                                                                                                                                     221 kB/s 1min 59s
+34% [8 Packages 2201 kB/19.3 MB 11%]                                                                                                                                                    96.9 kB/s 4min 32s
+34% [8 Packages 2281 kB/19.3 MB 12%]                                                                                                                                                    96.9 kB/s 4min 31s
+34% [8 Packages 2335 kB/19.3 MB 12%]                                                                                                                                                    96.9 kB/s 4min 31s
+34% [8 Packages 2380 kB/19.3 MB 12%]                                                                                                                                                    96.9 kB/s 4min 30s
+34% [8 Packages 2438 kB/19.3 MB 13%]                                                                                                                                                    96.9 kB/s 4min 29s
+35% [8 Packages 2468 kB/19.3 MB 13%]                                                                                                                                                    96.9 kB/s 4min 29s
+35% [8 Packages 2524 kB/19.3 MB 13%]                                                                                                                                                    96.9 kB/s 4min 29s
+35% [8 Packages 2577 kB/19.3 MB 13%]                                                                                                                                                    96.9 kB/s 4min 28s
+35% [8 Packages 2648 kB/19.3 MB 14%]                                                                                                                                                    96.9 kB/s 4min 27s
+35% [8 Packages 2648 kB/19.3 MB 14%]                                                                                                                                                    96.9 kB/s 4min 27s
+35% [8 Packages 2710 kB/19.3 MB 14%]                                                                                                                                                    96.9 kB/s 4min 27s
+35% [8 Packages 2744 kB/19.3 MB 14%]                                                                                                                                                    96.9 kB/s 4min 26s
+35% [8 Packages 2761 kB/19.3 MB 14%]                                                                                                                                                    93.1 kB/s 4min 37s
+35% [8 Packages 2782 kB/19.3 MB 14%]                                                                                                                                                    93.1 kB/s 4min 37s
+35% [8 Packages 2858 kB/19.3 MB 15%]                                                                                                                                                    93.1 kB/s 4min 36s
+36% [8 Packages 2886 kB/19.3 MB 15%]                                                                                                                                                    93.1 kB/s 4min 36s
+36% [8 Packages 2920 kB/19.3 MB 15%]                                                                                                                                                    93.1 kB/s 4min 35s
+36% [8 Packages 2983 kB/19.3 MB 15%]                                                                                                                                                    93.1 kB/s 4min 35s
+36% [8 Packages 3020 kB/19.3 MB 16%]                                                                                                                                                    93.1 kB/s 4min 34s
+36% [8 Packages 3045 kB/19.3 MB 16%]                                                                                                                                                    93.1 kB/s 4min 34s
+36% [8 Packages 3127 kB/19.3 MB 16%]                                                                                                                                                    93.1 kB/s 4min 33s
+36% [8 Packages 3127 kB/19.3 MB 16%]                                                                                                                                                    93.1 kB/s 4min 33s
+36% [8 Packages 3173 kB/19.3 MB 16%]                                                                                                                                                    93.1 kB/s 4min 33s
+36% [8 Packages 3216 kB/19.3 MB 17%]                                                                                                                                                    93.1 kB/s 4min 32s
+36% [8 Packages 3271 kB/19.3 MB 17%]                                                                                                                                                    84.7 kB/s 4min 59s
+37% [8 Packages 3331 kB/19.3 MB 17%]                                                                                                                                                    84.7 kB/s 4min 58s
+37% [8 Packages 3379 kB/19.3 MB 17%]                                                                                                                                                    84.7 kB/s 4min 57s
+37% [8 Packages 3425 kB/19.3 MB 18%]                                                                                                                                                    84.7 kB/s 4min 57s
+37% [8 Packages 3470 kB/19.3 MB 18%]                                                                                                                                                    84.7 kB/s 4min 56s
+37% [8 Packages 3539 kB/19.3 MB 18%]                                                                                                                                                    84.7 kB/s 4min 55s
+37% [8 Packages 3560 kB/19.3 MB 18%]                                                                                                                                                    84.7 kB/s 4min 55s
+37% [8 Packages 3598 kB/19.3 MB 19%]                                                                                                                                                    84.7 kB/s 4min 55s
+37% [8 Packages 3620 kB/19.3 MB 19%]                                                                                                                                                    84.7 kB/s 4min 54s
+37% [8 Packages 3700 kB/19.3 MB 19%]                                                                                                                                                    84.7 kB/s 4min 54s
+37% [8 Packages 3710 kB/19.3 MB 19%]                                                                                                                                                    84.7 kB/s 4min 53s
+38% [8 Packages 3752 kB/19.3 MB 19%]                                                                                                                                                    84.7 kB/s 4min 53s
+38% [8 Packages 3815 kB/19.3 MB 20%]                                                                                                                                                    90.3 kB/s 4min 34s
+38% [8 Packages 3860 kB/19.3 MB 20%]                                                                                                                                                    90.3 kB/s 4min 33s
+38% [8 Packages 3900 kB/19.3 MB 20%]                                                                                                                                                    90.3 kB/s 4min 33s
+38% [8 Packages 3967 kB/19.3 MB 21%]                                                                                                                                                    90.3 kB/s 4min 32s
+38% [8 Packages 3969 kB/19.3 MB 21%]                                                                                                                                                    90.3 kB/s 4min 32s
+38% [8 Packages 4029 kB/19.3 MB 21%]                                                                                                                                                    90.3 kB/s 4min 32s
+38% [8 Packages 4102 kB/19.3 MB 21%]                                                                                                                                                    90.3 kB/s 4min 31s
+38% [8 Packages 4173 kB/19.3 MB 22%]                                                                                                                                                    90.3 kB/s 4min 30s
+39% [8 Packages 4200 kB/19.3 MB 22%]                                                                                                                                                    90.3 kB/s 4min 30s
+39% [8 Packages 4276 kB/19.3 MB 22%]                                                                                                                                                    90.3 kB/s 4min 29s
+39% [8 Packages 4297 kB/19.3 MB 22%]                                                                                                                                                    90.3 kB/s 4min 29s
+39% [8 Packages 4393 kB/19.3 MB 23%]                                                                                                                                                    90.3 kB/s 4min 28s
+39% [8 Packages 4451 kB/19.3 MB 23%]                                                                                                                                                     106 kB/s 3min 48s
+39% [8 Packages 4474 kB/19.3 MB 23%]                                                                                                                                                     106 kB/s 3min 48s
+39% [8 Packages 4491 kB/19.3 MB 23%]                                                                                                                                                     106 kB/s 3min 47s
+39% [8 Packages 4591 kB/19.3 MB 24%]                                                                                                                                                     106 kB/s 3min 47s
+40% [8 Packages 4640 kB/19.3 MB 24%]                                                                                                                                                     106 kB/s 3min 46s
+40% [8 Packages 4698 kB/19.3 MB 24%]                                                                                                                                                     106 kB/s 3min 46s
+40% [8 Packages 4734 kB/19.3 MB 25%]                                                                                                                                                     106 kB/s 3min 45s
+40% [8 Packages 4809 kB/19.3 MB 25%]                                                                                                                                                     106 kB/s 3min 44s
+40% [8 Packages 4844 kB/19.3 MB 25%]                                                                                                                                                     106 kB/s 3min 44s
+40% [8 Packages 4853 kB/19.3 MB 25%]                                                                                                                                                     106 kB/s 3min 44s
+40% [8 Packages 4944 kB/19.3 MB 26%]                                                                                                                                                     106 kB/s 3min 43s
+40% [8 Packages 4974 kB/19.3 MB 26%]                                                                                                                                                     106 kB/s 3min 43s
+40% [8 Packages 5035 kB/19.3 MB 26%]                                                                                                                                                     96.9 kB/s 4min 3s
+41% [8 Packages 5064 kB/19.3 MB 26%]                                                                                                                                                     96.9 kB/s 4min 2s
+41% [8 Packages 5099 kB/19.3 MB 26%]                                                                                                                                                     96.9 kB/s 4min 2s
+41% [8 Packages 5120 kB/19.3 MB 27%]                                                                                                                                                     96.9 kB/s 4min 2s
+41% [8 Packages 5138 kB/19.3 MB 27%]                                                                                                                                                     96.9 kB/s 4min 2s
+41% [8 Packages 5193 kB/19.3 MB 27%]                                                                                                                                                     96.9 kB/s 4min 1s
+41% [8 Packages 5248 kB/19.3 MB 27%]                                                                                                                                                     96.9 kB/s 4min 1s
+41% [8 Packages 5286 kB/19.3 MB 27%]                                                                                                                                                     96.9 kB/s 4min 0s
+41% [8 Packages 5324 kB/19.3 MB 28%]                                                                                                                                                     96.9 kB/s 4min 0s
+41% [8 Packages 5346 kB/19.3 MB 28%]                                                                                                                                                     96.9 kB/s 4min 0s
+41% [8 Packages 5359 kB/19.3 MB 28%]                                                                                                                                                    96.9 kB/s 3min 59s
+41% [8 Packages 5454 kB/19.3 MB 28%]                                                                                                                                                    96.9 kB/s 3min 58s
+42% [8 Packages 5498 kB/19.3 MB 28%]                                                                                                                                                     77.0 kB/s 5min 0s
+42% [8 Packages 5537 kB/19.3 MB 29%]                                                                                                                                                    77.0 kB/s 4min 59s
+42% [8 Packages 5587 kB/19.3 MB 29%]                                                                                                                                                    77.0 kB/s 4min 58s
+42% [8 Packages 5609 kB/19.3 MB 29%]                                                                                                                                                    77.0 kB/s 4min 58s
+42% [8 Packages 5681 kB/19.3 MB 29%]                                                                                                                                                    77.0 kB/s 4min 57s
+42% [8 Packages 5730 kB/19.3 MB 30%]                                                                                                                                                    77.0 kB/s 4min 57s
+42% [8 Packages 5765 kB/19.3 MB 30%]                                                                                                                                                    77.0 kB/s 4min 56s
+42% [8 Packages 5811 kB/19.3 MB 30%]                                                                                                                                                    77.0 kB/s 4min 55s
+42% [8 Packages 5836 kB/19.3 MB 30%]                                                                                                                                                    77.0 kB/s 4min 55s
+42% [8 Packages 5895 kB/19.3 MB 31%]                                                                                                                                                    77.0 kB/s 4min 54s
+43% [8 Packages 5954 kB/19.3 MB 31%]                                                                                                                                                    77.0 kB/s 4min 54s
+43% [8 Packages 6016 kB/19.3 MB 31%]                                                                                                                                                    77.0 kB/s 4min 53s
+43% [8 Packages 6046 kB/19.3 MB 31%]                                                                                                                                                     91.0 kB/s 4min 8s
+43% [8 Packages 6098 kB/19.3 MB 32%]                                                                                                                                                     91.0 kB/s 4min 7s
+43% [8 Packages 6132 kB/19.3 MB 32%]                                                                                                                                                     91.0 kB/s 4min 7s
+43% [8 Packages 6212 kB/19.3 MB 32%]                                                                                                                                                     91.0 kB/s 4min 6s
+43% [8 Packages 6235 kB/19.3 MB 32%]                                                                                                                                                     91.0 kB/s 4min 5s
+43% [8 Packages 6262 kB/19.3 MB 32%]                                                                                                                                                     91.0 kB/s 4min 5s
+43% [8 Packages 6285 kB/19.3 MB 33%]                                                                                                                                                     91.0 kB/s 4min 5s
+44% [8 Packages 6374 kB/19.3 MB 33%]                                                                                                                                                     91.0 kB/s 4min 4s
+44% [8 Packages 6427 kB/19.3 MB 33%]                                                                                                                                                     91.0 kB/s 4min 3s
+44% [8 Packages 6462 kB/19.3 MB 33%]                                                                                                                                                     91.0 kB/s 4min 3s
+44% [8 Packages 6529 kB/19.3 MB 34%]                                                                                                                                                     91.0 kB/s 4min 2s
+44% [8 Packages 6557 kB/19.3 MB 34%]                                                                                                                                                     91.0 kB/s 4min 2s
+44% [8 Packages 6629 kB/19.3 MB 34%]                                                                                                                                                    96.9 kB/s 3min 46s
+44% [8 Packages 6648 kB/19.3 MB 34%]                                                                                                                                                    96.9 kB/s 3min 46s
+44% [8 Packages 6648 kB/19.3 MB 34%]                                                                                                                                                    96.9 kB/s 3min 46s
+45% [8 Packages 6816 kB/19.3 MB 35%]                                                                                                                                                    96.9 kB/s 3min 44s
+45% [8 Packages 6844 kB/19.3 MB 35%]                                                                                                                                                    96.9 kB/s 3min 44s
+45% [8 Packages 6897 kB/19.3 MB 36%]                                                                                                                                                    96.9 kB/s 3min 44s
+45% [8 Packages 6956 kB/19.3 MB 36%]                                                                                                                                                    96.9 kB/s 3min 43s
+45% [8 Packages 6985 kB/19.3 MB 36%]                                                                                                                                                    96.9 kB/s 3min 43s
+45% [8 Packages 7055 kB/19.3 MB 37%]                                                                                                                                                    96.9 kB/s 3min 42s
+45% [8 Packages 7089 kB/19.3 MB 37%]                                                                                                                                                    96.9 kB/s 3min 42s
+45% [8 Packages 7173 kB/19.3 MB 37%]                                                                                                                                                    96.9 kB/s 3min 41s
+46% [8 Packages 7273 kB/19.3 MB 38%]                                                                                                                                                    96.9 kB/s 3min 40s
+46% [8 Packages 7337 kB/19.3 MB 38%]                                                                                                                                                      118 kB/s 3min 0s
+46% [8 Packages 7390 kB/19.3 MB 38%]                                                                                                                                                      118 kB/s 3min 0s
+46% [8 Packages 7432 kB/19.3 MB 38%]                                                                                                                                                     118 kB/s 2min 59s
+46% [8 Packages 7473 kB/19.3 MB 39%]                                                                                                                                                     118 kB/s 2min 59s
+46% [8 Packages 7473 kB/19.3 MB 39%]                                                                                                                                                     118 kB/s 2min 59s
+46% [8 Packages 7556 kB/19.3 MB 39%]                                                                                                                                                     118 kB/s 2min 58s
+46% [8 Packages 7627 kB/19.3 MB 39%]                                                                                                                                                     118 kB/s 2min 58s
+46% [8 Packages 7674 kB/19.3 MB 40%]                                                                                                                                                     118 kB/s 2min 57s
+47% [8 Packages 7707 kB/19.3 MB 40%]                                                                                                                                                     118 kB/s 2min 57s
+47% [8 Packages 7782 kB/19.3 MB 40%]                                                                                                                                                     118 kB/s 2min 56s
+47% [8 Packages 7850 kB/19.3 MB 41%]                                                                                                                                                     118 kB/s 2min 56s
+47% [8 Packages 7918 kB/19.3 MB 41%]                                                                                                                                                     118 kB/s 2min 55s
+47% [8 Packages 7981 kB/19.3 MB 41%]                                                                                                                                                     107 kB/s 3min 12s
+47% [8 Packages 7993 kB/19.3 MB 41%]                                                                                                                                                     107 kB/s 3min 12s
+47% [8 Packages 8043 kB/19.3 MB 42%]                                                                                                                                                     107 kB/s 3min 12s
+47% [8 Packages 8088 kB/19.3 MB 42%]                                                                                                                                                     107 kB/s 3min 11s
+47% [8 Packages 8097 kB/19.3 MB 42%]                                                                                                                                                     107 kB/s 3min 11s
+48% [8 Packages 8188 kB/19.3 MB 42%]                                                                                                                                                     107 kB/s 3min 10s
+48% [8 Packages 8188 kB/19.3 MB 42%]                                                                                                                                                     107 kB/s 3min 10s
+48% [8 Packages 8319 kB/19.3 MB 43%]                                                                                                                                                      107 kB/s 3min 9s
+48% [8 Packages 8345 kB/19.3 MB 43%]                                                                                                                                                      107 kB/s 3min 9s
+48% [8 Packages 8345 kB/19.3 MB 43%]                                                                                                                                                      107 kB/s 3min 9s
+48% [8 Packages 8441 kB/19.3 MB 44%]                                                                                                                                                      107 kB/s 3min 8s
+48% [8 Packages 8535 kB/19.3 MB 44%]                                                                                                                                                      107 kB/s 3min 7s
+49% [8 Packages 8579 kB/19.3 MB 44%]                                                                                                                                                    99.3 kB/s 3min 21s
+49% [8 Packages 8642 kB/19.3 MB 45%]                                                                                                                                                    99.3 kB/s 3min 21s
+49% [8 Packages 8642 kB/19.3 MB 45%]                                                                                                                                                    99.3 kB/s 3min 21s
+49% [8 Packages 8660 kB/19.3 MB 45%]                                                                                                                                                    99.3 kB/s 3min 20s
+49% [8 Packages 8686 kB/19.3 MB 45%]                                                                                                                                                    99.3 kB/s 3min 20s
+49% [8 Packages 8766 kB/19.3 MB 45%]                                                                                                                                                    99.3 kB/s 3min 19s
+49% [8 Packages 8799 kB/19.3 MB 46%]                                                                                                                                                    99.3 kB/s 3min 19s
+49% [8 Packages 8874 kB/19.3 MB 46%]                                                                                                                                                    99.3 kB/s 3min 18s
+49% [8 Packages 8896 kB/19.3 MB 46%]                                                                                                                                                    99.3 kB/s 3min 18s
+49% [8 Packages 8938 kB/19.3 MB 46%]                                                                                                                                                    99.3 kB/s 3min 18s
+50% [8 Packages 8989 kB/19.3 MB 47%]                                                                                                                                                    99.3 kB/s 3min 17s
+50% [8 Packages 9067 kB/19.3 MB 47%]                                                                                                                                                    99.3 kB/s 3min 16s
+50% [8 Packages 9080 kB/19.3 MB 47%]                                                                                                                                                    83.2 kB/s 3min 54s
+50% [8 Packages 9148 kB/19.3 MB 47%]                                                                                                                                                    83.2 kB/s 3min 53s
+50% [8 Packages 9161 kB/19.3 MB 47%]                                                                                                                                                    83.2 kB/s 3min 53s
+50% [8 Packages 9226 kB/19.3 MB 48%]                                                                                                                                                    83.2 kB/s 3min 52s
+50% [8 Packages 9266 kB/19.3 MB 48%]                                                                                                                                                    83.2 kB/s 3min 52s
+50% [8 Packages 9327 kB/19.3 MB 48%]                                                                                                                                                    83.2 kB/s 3min 51s
+50% [8 Packages 9334 kB/19.3 MB 48%]                                                                                                                                                    83.2 kB/s 3min 51s
+50% [8 Packages 9392 kB/19.3 MB 49%]                                                                                                                                                    83.2 kB/s 3min 50s
+51% [8 Packages 9437 kB/19.3 MB 49%]                                                                                                                                                    83.2 kB/s 3min 50s
+51% [8 Packages 9485 kB/19.3 MB 49%]                                                                                                                                                    83.2 kB/s 3min 49s
+51% [8 Packages 9514 kB/19.3 MB 49%]                                                                                                                                                    83.2 kB/s 3min 49s
+51% [8 Packages 9550 kB/19.3 MB 49%]                                                                                                                                                    83.2 kB/s 3min 49s
+51% [8 Packages 9550 kB/19.3 MB 49%]                                                                                                                                                     78.1 kB/s 4min 3s
+51% [8 Packages 9631 kB/19.3 MB 50%]                                                                                                                                                     78.1 kB/s 4min 2s
+51% [8 Packages 9658 kB/19.3 MB 50%]                                                                                                                                                     78.1 kB/s 4min 2s
+51% [8 Packages 9658 kB/19.3 MB 50%]                                                                                                                                                     78.1 kB/s 4min 2s
+51% [8 Packages 9752 kB/19.3 MB 50%]                                                                                                                                                     78.1 kB/s 4min 1s
+51% [8 Packages 9752 kB/19.3 MB 50%]                                                                                                                                                     78.1 kB/s 4min 1s
+51% [8 Packages 9771 kB/19.3 MB 51%]                                                                                                                                                     78.1 kB/s 4min 1s
+51% [8 Packages 9808 kB/19.3 MB 51%]                                                                                                                                                     78.1 kB/s 4min 0s
+51% [8 Packages 9857 kB/19.3 MB 51%]                                                                                                                                                     78.1 kB/s 4min 0s
+52% [8 Packages 9865 kB/19.3 MB 51%]                                                                                                                                                    78.1 kB/s 3min 59s
+52% [8 Packages 9906 kB/19.3 MB 51%]                                                                                                                                                    78.1 kB/s 3min 59s
+52% [8 Packages 9947 kB/19.3 MB 51%]                                                                                                                                                    78.1 kB/s 3min 58s
+52% [8 Packages 9999 kB/19.3 MB 52%]                                                                                                                                                     74.5 kB/s 4min 9s
+52% [8 Packages 9999 kB/19.3 MB 52%]                                                                                                                                                     74.5 kB/s 4min 9s
+52% [8 Packages 10.0 MB/19.3 MB 52%]                                                                                                                                                     74.5 kB/s 4min 9s
+52% [8 Packages 10.1 MB/19.3 MB 52%]                                                                                                                                                     74.5 kB/s 4min 8s
+52% [8 Packages 10.1 MB/19.3 MB 53%]                                                                                                                                                     74.5 kB/s 4min 7s
+52% [8 Packages 10.2 MB/19.3 MB 53%]                                                                                                                                                     74.5 kB/s 4min 7s
+52% [8 Packages 10.2 MB/19.3 MB 53%]                                                                                                                                                     74.5 kB/s 4min 6s
+52% [8 Packages 10.2 MB/19.3 MB 53%]                                                                                                                                                     74.5 kB/s 4min 6s
+52% [8 Packages 10.3 MB/19.3 MB 53%]                                                                                                                                                     74.5 kB/s 4min 5s
+53% [8 Packages 10.4 MB/19.3 MB 54%]                                                                                                                                                     74.5 kB/s 4min 4s
+53% [8 Packages 10.4 MB/19.3 MB 54%]                                                                                                                                                     74.5 kB/s 4min 4s
+53% [8 Packages 10.4 MB/19.3 MB 54%]                                                                                                                                                     74.5 kB/s 4min 4s
+53% [8 Packages 10.5 MB/19.3 MB 54%]                                                                                                                                                    76.2 kB/s 3min 58s
+53% [8 Packages 10.5 MB/19.3 MB 54%]                                                                                                                                                    76.2 kB/s 3min 58s
+53% [8 Packages 10.5 MB/19.3 MB 54%]                                                                                                                                                    76.2 kB/s 3min 57s
+53% [8 Packages 10.6 MB/19.3 MB 55%]                                                                                                                                                    76.2 kB/s 3min 56s
+53% [8 Packages 10.6 MB/19.3 MB 55%]                                                                                                                                                    76.2 kB/s 3min 56s
+53% [8 Packages 10.6 MB/19.3 MB 55%]                                                                                                                                                    76.2 kB/s 3min 55s
+53% [8 Packages 10.7 MB/19.3 MB 55%]                                                                                                                                                    76.2 kB/s 3min 55s
+53% [8 Packages 10.7 MB/19.3 MB 55%]                                                                                                                                                    76.2 kB/s 3min 55s
+53% [8 Packages 10.7 MB/19.3 MB 56%]                                                                                                                                                    76.2 kB/s 3min 54s
+54% [8 Packages 10.8 MB/19.3 MB 56%]                                                                                                                                                    76.2 kB/s 3min 54s
+54% [8 Packages 10.8 MB/19.3 MB 56%]                                                                                                                                                    76.2 kB/s 3min 53s
+54% [8 Packages 10.8 MB/19.3 MB 56%]                                                                                                                                                    76.2 kB/s 3min 53s
+54% [8 Packages 10.9 MB/19.3 MB 56%]                                                                                                                                                    68.1 kB/s 4min 20s
+54% [8 Packages 10.9 MB/19.3 MB 56%]                                                                                                                                                    68.1 kB/s 4min 20s
+54% [8 Packages 10.9 MB/19.3 MB 57%]                                                                                                                                                    68.1 kB/s 4min 19s
+54% [8 Packages 10.9 MB/19.3 MB 57%]                                                                                                                                                    68.1 kB/s 4min 19s
+54% [8 Packages 11.0 MB/19.3 MB 57%]                                                                                                                                                    68.1 kB/s 4min 18s
+54% [8 Packages 11.0 MB/19.3 MB 57%]                                                                                                                                                    68.1 kB/s 4min 18s
+54% [8 Packages 11.1 MB/19.3 MB 57%]                                                                                                                                                    68.1 kB/s 4min 17s
+54% [8 Packages 11.1 MB/19.3 MB 58%]                                                                                                                                                    68.1 kB/s 4min 16s
+54% [8 Packages 11.1 MB/19.3 MB 58%]                                                                                                                                                    68.1 kB/s 4min 16s
+54% [8 Packages 11.1 MB/19.3 MB 58%]                                                                                                                                                    68.1 kB/s 4min 16s
+55% [8 Packages 11.2 MB/19.3 MB 58%]                                                                                                                                                    68.1 kB/s 4min 15s
+55% [8 Packages 11.2 MB/19.3 MB 58%]                                                                                                                                                    68.1 kB/s 4min 15s
+55% [8 Packages 11.3 MB/19.3 MB 58%]                                                                                                                                                    67.6 kB/s 4min 16s
+55% [8 Packages 11.3 MB/19.3 MB 58%]                                                                                                                                                    67.6 kB/s 4min 16s
+55% [8 Packages 11.3 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 15s
+55% [8 Packages 11.3 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 15s
+55% [8 Packages 11.4 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 14s
+55% [8 Packages 11.4 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 13s
+55% [8 Packages 11.5 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 13s
+55% [8 Packages 11.5 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 13s
+55% [8 Packages 11.5 MB/19.3 MB 59%]                                                                                                                                                    67.6 kB/s 4min 13s
+55% [8 Packages 11.6 MB/19.3 MB 60%]                                                                                                                                                    67.6 kB/s 4min 12s
+55% [8 Packages 11.6 MB/19.3 MB 60%]                                                                                                                                                    67.6 kB/s 4min 11s
+55% [8 Packages 11.6 MB/19.3 MB 60%]                                                                                                                                                    67.6 kB/s 4min 11s
+56% [8 Packages 11.6 MB/19.3 MB 60%]                                                                                                                                                    61.7 kB/s 4min 35s
+56% [8 Packages 11.7 MB/19.3 MB 60%]                                                                                                                                                    61.7 kB/s 4min 34s
+56% [8 Packages 11.7 MB/19.3 MB 60%]                                                                                                                                                    61.7 kB/s 4min 34s
+56% [8 Packages 11.7 MB/19.3 MB 61%]                                                                                                                                                    61.7 kB/s 4min 33s
+56% [8 Packages 11.8 MB/19.3 MB 61%]                                                                                                                                                    61.7 kB/s 4min 33s
+56% [8 Packages 11.8 MB/19.3 MB 61%]                                                                                                                                                    61.7 kB/s 4min 32s
+56% [8 Packages 11.8 MB/19.3 MB 61%]                                                                                                                                                    61.7 kB/s 4min 32s
+56% [8 Packages 11.9 MB/19.3 MB 61%]                                                                                                                                                    61.7 kB/s 4min 31s
+56% [8 Packages 11.9 MB/19.3 MB 62%]                                                                                                                                                    61.7 kB/s 4min 31s
+56% [8 Packages 11.9 MB/19.3 MB 62%]                                                                                                                                                    61.7 kB/s 4min 30s
+56% [8 Packages 11.9 MB/19.3 MB 62%]                                                                                                                                                    61.7 kB/s 4min 30s
+56% [8 Packages 12.0 MB/19.3 MB 62%]                                                                                                                                                    61.7 kB/s 4min 29s
+56% [8 Packages 12.0 MB/19.3 MB 62%]                                                                                                                                                    60.2 kB/s 4min 35s
+56% [8 Packages 12.0 MB/19.3 MB 62%]                                                                                                                                                    60.2 kB/s 4min 35s
+57% [8 Packages 12.1 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 34s
+57% [8 Packages 12.1 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 34s
+57% [8 Packages 12.1 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 33s
+57% [8 Packages 12.1 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 33s
+57% [8 Packages 12.2 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 32s
+57% [8 Packages 12.2 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 32s
+57% [8 Packages 12.2 MB/19.3 MB 63%]                                                                                                                                                    60.2 kB/s 4min 32s
+57% [8 Packages 12.3 MB/19.3 MB 64%]                                                                                                                                                    60.2 kB/s 4min 31s
+57% [8 Packages 12.3 MB/19.3 MB 64%]                                                                                                                                                    60.2 kB/s 4min 31s
+57% [8 Packages 12.3 MB/19.3 MB 64%]                                                                                                                                                    60.2 kB/s 4min 30s
+57% [8 Packages 12.3 MB/19.3 MB 64%]                                                                                                                                                    51.6 kB/s 5min 15s
+57% [8 Packages 12.4 MB/19.3 MB 64%]                                                                                                                                                    51.6 kB/s 5min 14s
+57% [8 Packages 12.4 MB/19.3 MB 64%]                                                                                                                                                    51.6 kB/s 5min 13s
+57% [8 Packages 12.4 MB/19.3 MB 64%]                                                                                                                                                    51.6 kB/s 5min 13s
+57% [8 Packages 12.4 MB/19.3 MB 64%]                                                                                                                                                    51.6 kB/s 5min 13s
+58% [8 Packages 12.5 MB/19.3 MB 65%]                                                                                                                                                    51.6 kB/s 5min 11s
+58% [8 Packages 12.5 MB/19.3 MB 65%]                                                                                                                                                    51.6 kB/s 5min 11s
+58% [8 Packages 12.6 MB/19.3 MB 65%]                                                                                                                                                    51.6 kB/s 5min 10s
+58% [8 Packages 12.6 MB/19.3 MB 65%]                                                                                                                                                     51.6 kB/s 5min 9s
+58% [8 Packages 12.6 MB/19.3 MB 65%]                                                                                                                                                     51.6 kB/s 5min 9s
+58% [8 Packages 12.7 MB/19.3 MB 66%]                                                                                                                                                     51.6 kB/s 5min 9s
+58% [8 Packages 12.7 MB/19.3 MB 66%]                                                                                                                                                     51.6 kB/s 5min 9s
+58% [8 Packages 12.7 MB/19.3 MB 66%]                                                                                                                                                    70.0 kB/s 3min 46s
+58% [8 Packages 12.7 MB/19.3 MB 66%]                                                                                                                                                    70.0 kB/s 3min 46s
+58% [8 Packages 12.8 MB/19.3 MB 66%]                                                                                                                                                    70.0 kB/s 3min 45s
+58% [8 Packages 12.8 MB/19.3 MB 66%]                                                                                                                                                    70.0 kB/s 3min 45s
+58% [8 Packages 12.9 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 44s
+58% [8 Packages 12.9 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 44s
+59% [8 Packages 12.9 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 44s
+59% [8 Packages 12.9 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 43s
+59% [8 Packages 13.0 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 43s
+59% [8 Packages 13.0 MB/19.3 MB 67%]                                                                                                                                                    70.0 kB/s 3min 42s
+59% [8 Packages 13.1 MB/19.3 MB 68%]                                                                                                                                                    70.0 kB/s 3min 41s
+59% [8 Packages 13.1 MB/19.3 MB 68%]                                                                                                                                                    70.0 kB/s 3min 41s
+59% [8 Packages 13.2 MB/19.3 MB 68%]                                                                                                                                                    68.8 kB/s 3min 44s
+59% [8 Packages 13.2 MB/19.3 MB 68%]                                                                                                                                                    68.8 kB/s 3min 44s
+59% [8 Packages 13.2 MB/19.3 MB 68%]                                                                                                                                                    68.8 kB/s 3min 44s
+59% [8 Packages 13.2 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 43s
+59% [8 Packages 13.3 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 42s
+59% [8 Packages 13.3 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 42s
+59% [8 Packages 13.3 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 42s
+60% [8 Packages 13.4 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 41s
+60% [8 Packages 13.4 MB/19.3 MB 69%]                                                                                                                                                    68.8 kB/s 3min 41s
+60% [8 Packages 13.4 MB/19.3 MB 70%]                                                                                                                                                    68.8 kB/s 3min 40s
+60% [8 Packages 13.5 MB/19.3 MB 70%]                                                                                                                                                    68.8 kB/s 3min 40s
+60% [8 Packages 13.5 MB/19.3 MB 70%]                                                                                                                                                    68.8 kB/s 3min 40s
+60% [8 Packages 13.5 MB/19.3 MB 70%]                                                                                                                                                    59.2 kB/s 4min 14s
+60% [8 Packages 13.5 MB/19.3 MB 70%]                                                                                                                                                    59.2 kB/s 4min 14s
+60% [8 Packages 13.6 MB/19.3 MB 70%]                                                                                                                                                    59.2 kB/s 4min 13s
+60% [8 Packages 13.6 MB/19.3 MB 70%]                                                                                                                                                    59.2 kB/s 4min 13s
+60% [8 Packages 13.6 MB/19.3 MB 70%]                                                                                                                                                    59.2 kB/s 4min 13s
+60% [8 Packages 13.7 MB/19.3 MB 71%]                                                                                                                                                    59.2 kB/s 4min 12s
+60% [8 Packages 13.7 MB/19.3 MB 71%]                                                                                                                                                    59.2 kB/s 4min 12s
+60% [8 Packages 13.7 MB/19.3 MB 71%]                                                                                                                                                    59.2 kB/s 4min 11s
+60% [8 Packages 13.8 MB/19.3 MB 71%]                                                                                                                                                    59.2 kB/s 4min 10s
+60% [8 Packages 13.8 MB/19.3 MB 71%]                                                                                                                                                    59.2 kB/s 4min 10s
+61% [8 Packages 13.8 MB/19.3 MB 71%]                                                                                                                                                     59.2 kB/s 4min 9s
+61% [8 Packages 13.8 MB/19.3 MB 72%]                                                                                                                                                     59.2 kB/s 4min 9s
+61% [8 Packages 13.9 MB/19.3 MB 72%]                                                                                                                                                    62.3 kB/s 3min 56s
+61% [8 Packages 13.9 MB/19.3 MB 72%]                                                                                                                                                    62.3 kB/s 3min 56s
+61% [8 Packages 14.0 MB/19.3 MB 72%]                                                                                                                                                    62.3 kB/s 3min 55s
+61% [8 Packages 14.0 MB/19.3 MB 72%]                                                                                                                                                    62.3 kB/s 3min 55s
+61% [8 Packages 14.0 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 54s
+61% [8 Packages 14.0 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 54s
+61% [8 Packages 14.1 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 53s
+61% [8 Packages 14.1 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 52s
+61% [8 Packages 14.1 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 52s
+61% [8 Packages 14.2 MB/19.3 MB 73%]                                                                                                                                                    62.3 kB/s 3min 51s
+61% [8 Packages 14.2 MB/19.3 MB 74%]                                                                                                                                                    62.3 kB/s 3min 51s
+62% [8 Packages 14.2 MB/19.3 MB 74%]                                                                                                                                                    62.3 kB/s 3min 50s
+62% [8 Packages 14.3 MB/19.3 MB 74%]                                                                                                                                                    65.9 kB/s 3min 37s
+62% [8 Packages 14.3 MB/19.3 MB 74%]                                                                                                                                                    65.9 kB/s 3min 37s
+62% [8 Packages 14.3 MB/19.3 MB 74%]                                                                                                                                                    65.9 kB/s 3min 36s
+62% [8 Packages 14.4 MB/19.3 MB 74%]                                                                                                                                                    65.9 kB/s 3min 35s
+62% [8 Packages 14.4 MB/19.3 MB 74%]                                                                                                                                                    65.9 kB/s 3min 35s
+62% [8 Packages 14.4 MB/19.3 MB 75%]                                                                                                                                                    65.9 kB/s 3min 35s
+62% [8 Packages 14.5 MB/19.3 MB 75%]                                                                                                                                                    65.9 kB/s 3min 34s
+62% [8 Packages 14.5 MB/19.3 MB 75%]                                                                                                                                                    65.9 kB/s 3min 34s
+62% [8 Packages 14.5 MB/19.3 MB 75%]                                                                                                                                                    65.9 kB/s 3min 33s
+62% [8 Packages 14.6 MB/19.3 MB 75%]                                                                                                                                                    65.9 kB/s 3min 33s
+62% [8 Packages 14.6 MB/19.3 MB 76%]                                                                                                                                                    65.9 kB/s 3min 32s
+62% [8 Packages 14.6 MB/19.3 MB 76%]                                                                                                                                                    65.9 kB/s 3min 32s
+62% [8 Packages 14.7 MB/19.3 MB 76%]                                                                                                                                                    62.7 kB/s 3min 42s
+63% [8 Packages 14.7 MB/19.3 MB 76%]                                                                                                                                                    62.7 kB/s 3min 41s
+63% [8 Packages 14.8 MB/19.3 MB 76%]                                                                                                                                                    62.7 kB/s 3min 40s
+63% [8 Packages 14.8 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 40s
+63% [8 Packages 14.9 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 39s
+63% [8 Packages 14.9 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 38s
+63% [8 Packages 14.9 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 38s
+63% [8 Packages 14.9 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 37s
+63% [8 Packages 14.9 MB/19.3 MB 77%]                                                                                                                                                    62.7 kB/s 3min 37s
+63% [8 Packages 15.0 MB/19.3 MB 78%]                                                                                                                                                    62.7 kB/s 3min 36s
+64% [8 Packages 15.1 MB/19.3 MB 78%]                                                                                                                                                    62.7 kB/s 3min 35s
+64% [8 Packages 15.1 MB/19.3 MB 78%]                                                                                                                                                    62.7 kB/s 3min 35s
+64% [8 Packages 15.1 MB/19.3 MB 78%]                                                                                                                                                    78.5 kB/s 2min 51s
+64% [8 Packages 15.2 MB/19.3 MB 79%]                                                                                                                                                    78.5 kB/s 2min 50s
+64% [8 Packages 15.3 MB/19.3 MB 79%]                                                                                                                                                    78.5 kB/s 2min 49s
+64% [8 Packages 15.4 MB/19.3 MB 80%]                                                                                                                                                    78.5 kB/s 2min 48s
+64% [8 Packages 15.4 MB/19.3 MB 80%]                                                                                                                                                    78.5 kB/s 2min 48s
+64% [8 Packages 15.5 MB/19.3 MB 80%]                                                                                                                                                    78.5 kB/s 2min 47s
+64% [8 Packages 15.5 MB/19.3 MB 80%]                                                                                                                                                    78.5 kB/s 2min 46s
+65% [8 Packages 15.6 MB/19.3 MB 81%]                                                                                                                                                    78.5 kB/s 2min 45s
+65% [8 Packages 15.6 MB/19.3 MB 81%]                                                                                                                                                    78.5 kB/s 2min 45s
+65% [8 Packages 15.6 MB/19.3 MB 81%]                                                                                                                                                    78.5 kB/s 2min 45s
+65% [8 Packages 15.7 MB/19.3 MB 81%]                                                                                                                                                    78.5 kB/s 2min 44s
+65% [8 Packages 15.7 MB/19.3 MB 81%]                                                                                                                                                    78.5 kB/s 2min 44s
+65% [8 Packages 15.7 MB/19.3 MB 81%]                                                                                                                                                      102 kB/s 2min 6s
+65% [8 Packages 15.8 MB/19.3 MB 82%]                                                                                                                                                      102 kB/s 2min 5s
+65% [8 Packages 15.9 MB/19.3 MB 82%]                                                                                                                                                      102 kB/s 2min 5s
+65% [8 Packages 15.9 MB/19.3 MB 82%]                                                                                                                                                      102 kB/s 2min 4s
+65% [8 Packages 16.0 MB/19.3 MB 83%]                                                                                                                                                      102 kB/s 2min 4s
+66% [8 Packages 16.0 MB/19.3 MB 83%]                                                                                                                                                      102 kB/s 2min 4s
+66% [8 Packages 16.0 MB/19.3 MB 83%]                                                                                                                                                      102 kB/s 2min 3s
+66% [8 Packages 16.1 MB/19.3 MB 83%]                                                                                                                                                      102 kB/s 2min 3s
+66% [8 Packages 16.1 MB/19.3 MB 84%]                                                                                                                                                      102 kB/s 2min 2s
+66% [8 Packages 16.2 MB/19.3 MB 84%]                                                                                                                                                      102 kB/s 2min 2s
+66% [8 Packages 16.2 MB/19.3 MB 84%]                                                                                                                                                      102 kB/s 2min 2s
+66% [8 Packages 16.2 MB/19.3 MB 84%]                                                                                                                                                      102 kB/s 2min 1s
+66% [8 Packages 16.3 MB/19.3 MB 85%]                                                                                                                                                     96.9 kB/s 2min 6s
+66% [8 Packages 16.4 MB/19.3 MB 85%]                                                                                                                                                     96.9 kB/s 2min 6s
+66% [8 Packages 16.4 MB/19.3 MB 85%]                                                                                                                                                     96.9 kB/s 2min 6s
+66% [8 Packages 16.4 MB/19.3 MB 85%]                                                                                                                                                     96.9 kB/s 2min 5s
+67% [8 Packages 16.5 MB/19.3 MB 85%]                                                                                                                                                     96.9 kB/s 2min 5s
+67% [8 Packages 16.6 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 4s
+67% [8 Packages 16.6 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 3s
+67% [8 Packages 16.6 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 3s
+67% [8 Packages 16.7 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 3s
+67% [8 Packages 16.7 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 3s
+67% [8 Packages 16.7 MB/19.3 MB 86%]                                                                                                                                                     96.9 kB/s 2min 2s
+67% [8 Packages 16.8 MB/19.3 MB 87%]                                                                                                                                                     96.9 kB/s 2min 2s
+67% [8 Packages 16.8 MB/19.3 MB 87%]                                                                                                                                                    75.7 kB/s 2min 36s
+68% [8 Packages 16.9 MB/19.3 MB 87%]                                                                                                                                                    75.7 kB/s 2min 35s
+68% [8 Packages 16.9 MB/19.3 MB 88%]                                                                                                                                                    75.7 kB/s 2min 34s
+68% [8 Packages 17.0 MB/19.3 MB 88%]                                                                                                                                                    75.7 kB/s 2min 33s
+68% [8 Packages 17.0 MB/19.3 MB 88%]                                                                                                                                                    75.7 kB/s 2min 33s
+68% [8 Packages 17.1 MB/19.3 MB 88%]                                                                                                                                                    75.7 kB/s 2min 32s
+68% [8 Packages 17.1 MB/19.3 MB 89%]                                                                                                                                                    75.7 kB/s 2min 31s
+68% [8 Packages 17.2 MB/19.3 MB 89%]                                                                                                                                                    75.7 kB/s 2min 31s
+68% [8 Packages 17.2 MB/19.3 MB 89%]                                                                                                                                                    75.7 kB/s 2min 30s
+68% [8 Packages 17.3 MB/19.3 MB 89%]                                                                                                                                                    75.7 kB/s 2min 29s
+69% [8 Packages 17.3 MB/19.3 MB 90%]                                                                                                                                                    75.7 kB/s 2min 28s
+69% [8 Packages 17.4 MB/19.3 MB 90%]                                                                                                                                                    75.7 kB/s 2min 28s
+69% [8 Packages 17.5 MB/19.3 MB 90%]                                                                                                                                                     112 kB/s 1min 39s
+69% [8 Packages 17.5 MB/19.3 MB 91%]                                                                                                                                                     112 kB/s 1min 39s
+69% [8 Packages 17.6 MB/19.3 MB 91%]                                                                                                                                                     112 kB/s 1min 38s
+69% [8 Packages 17.6 MB/19.3 MB 91%]                                                                                                                                                     112 kB/s 1min 38s
+69% [8 Packages 17.6 MB/19.3 MB 91%]                                                                                                                                                     112 kB/s 1min 38s
+70% [8 Packages 17.8 MB/19.3 MB 92%]                                                                                                                                                     112 kB/s 1min 36s
+70% [8 Packages 17.8 MB/19.3 MB 92%]                                                                                                                                                     112 kB/s 1min 36s
+70% [8 Packages 17.9 MB/19.3 MB 93%]                                                                                                                                                     112 kB/s 1min 35s
+70% [8 Packages 17.9 MB/19.3 MB 93%]                                                                                                                                                     112 kB/s 1min 35s
+70% [8 Packages 17.9 MB/19.3 MB 93%]                                                                                                                                                     112 kB/s 1min 35s
+70% [8 Packages 17.9 MB/19.3 MB 93%]                                                                                                                                                     112 kB/s 1min 35s
+70% [8 Packages 18.1 MB/19.3 MB 94%]                                                                                                                                                     112 kB/s 1min 33s
+70% [8 Packages 18.1 MB/19.3 MB 94%]                                                                                                                                                     110 kB/s 1min 35s
+71% [8 Packages 18.2 MB/19.3 MB 94%]                                                                                                                                                     110 kB/s 1min 35s
+71% [8 Packages 18.2 MB/19.3 MB 94%]                                                                                                                                                     110 kB/s 1min 34s
+71% [8 Packages 18.3 MB/19.3 MB 95%]                                                                                                                                                     110 kB/s 1min 33s
+71% [8 Packages 18.3 MB/19.3 MB 95%]                                                                                                                                                     110 kB/s 1min 33s
+71% [8 Packages 18.4 MB/19.3 MB 95%]                                                                                                                                                     110 kB/s 1min 32s
+71% [8 Packages 18.5 MB/19.3 MB 96%]                                                                                                                                                     110 kB/s 1min 32s
+71% [8 Packages 18.5 MB/19.3 MB 96%]                                                                                                                                                     110 kB/s 1min 31s
+71% [8 Packages 18.5 MB/19.3 MB 96%]                                                                                                                                                     110 kB/s 1min 31s
+71% [8 Packages 18.6 MB/19.3 MB 96%]                                                                                                                                                     110 kB/s 1min 31s
+72% [8 Packages 18.6 MB/19.3 MB 97%]                                                                                                                                                     110 kB/s 1min 30s
+72% [8 Packages 18.7 MB/19.3 MB 97%]                                                                                                                                                     110 kB/s 1min 30s
+72% [8 Packages 18.8 MB/19.3 MB 97%]                                                                                                                                                     110 kB/s 1min 29s
+72% [8 Packages 18.8 MB/19.3 MB 97%]                                                                                                                                                     110 kB/s 1min 29s
+72% [8 Packages 18.8 MB/19.3 MB 98%]                                                                                                                                                     110 kB/s 1min 28s
+72% [8 Packages 18.9 MB/19.3 MB 98%]                                                                                                                                                     110 kB/s 1min 28s
+72% [8 Packages 19.0 MB/19.3 MB 98%]                                                                                                                                                     110 kB/s 1min 27s
+72% [8 Packages 19.0 MB/19.3 MB 98%]                                                                                                                                                     110 kB/s 1min 27s
+73% [8 Packages 19.0 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 26s
+73% [8 Packages 19.1 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 26s
+73% [8 Packages 19.1 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 26s
+73% [8 Packages 19.2 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 25s
+73% [8 Packages 19.2 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 25s
+73% [8 Packages 19.2 MB/19.3 MB 99%]                                                                                                                                                     110 kB/s 1min 25s
+73% [8 Packages 19.3 MB/19.3 MB 100%]                                                                                                                                                   88.2 kB/s 1min 45s
+73% [Waiting for headers]                                                                                                                                                               88.2 kB/s 1min 45s
+                                                                                                                                                                                                          
+Get:10 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+
+73% [10 Packages 14.2 kB/117 kB 12%]                                                                                                                                                    88.2 kB/s 1min 45s
+73% [8 Packages store 0 B] [10 Packages 14.2 kB/117 kB 12%]                                                                                                                             88.2 kB/s 1min 45s
+73% [8 Packages store 0 B] [10 Packages 14.2 kB/117 kB 12%]                                                                                                                             88.2 kB/s 1min 45s
+74% [10 Packages 70.8 kB/117 kB 60%]                                                                                                                                                    88.2 kB/s 1min 44s
+74% [Waiting for headers]                                                                                                                                                               88.2 kB/s 1min 44s
+                                                                                                                                                                                                          
+Get:11 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+
+74% [11 Packages 10.8 kB/331 kB 3%]                                                                                                                                                     88.2 kB/s 1min 43s
+74% [10 Packages store 0 B] [11 Packages 10.8 kB/331 kB 3%]                                                                                                                             88.2 kB/s 1min 43s
+75% [11 Packages 10.8 kB/331 kB 3%]                                                                                                                                                     88.2 kB/s 1min 43s
+75% [11 Packages 14.6 kB/331 kB 4%]                                                                                                                                                     88.2 kB/s 1min 43s
+75% [11 Packages 62.3 kB/331 kB 19%]                                                                                                                                                    88.2 kB/s 1min 43s
+75% [11 Packages 143 kB/331 kB 43%]                                                                                                                                                     88.2 kB/s 1min 42s
+75% [11 Packages 198 kB/331 kB 60%]                                                                                                                                                     88.2 kB/s 1min 41s
+75% [11 Packages 239 kB/331 kB 72%]                                                                                                                                                     88.2 kB/s 1min 41s
+75% [11 Packages 299 kB/331 kB 90%]                                                                                                                                                     88.2 kB/s 1min 40s
+75% [Waiting for headers]                                                                                                                                                               88.2 kB/s 1min 40s
+                                                                                                                                                                                                          
+Get:12 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+
+75% [12 Packages 12.9 kB/1808 kB 1%]                                                                                                                                                    88.2 kB/s 1min 40s
+75% [11 Packages store 0 B] [12 Packages 12.9 kB/1808 kB 1%]                                                                                                                            88.2 kB/s 1min 40s
+76% [12 Packages 12.9 kB/1808 kB 1%]                                                                                                                                                    88.2 kB/s 1min 40s
+76% [12 Packages 32.2 kB/1808 kB 2%]                                                                                                                                                    88.2 kB/s 1min 39s
+76% [12 Packages 32.2 kB/1808 kB 2%]                                                                                                                                                    88.2 kB/s 1min 39s
+76% [12 Packages 129 kB/1808 kB 7%]                                                                                                                                                     88.2 kB/s 1min 38s
+76% [12 Packages 129 kB/1808 kB 7%]                                                                                                                                                     91.1 kB/s 1min 35s
+76% [12 Packages 138 kB/1808 kB 8%]                                                                                                                                                     91.1 kB/s 1min 35s
+76% [12 Packages 202 kB/1808 kB 11%]                                                                                                                                                    91.1 kB/s 1min 34s
+76% [12 Packages 251 kB/1808 kB 14%]                                                                                                                                                    91.1 kB/s 1min 34s
+77% [12 Packages 305 kB/1808 kB 17%]                                                                                                                                                    91.1 kB/s 1min 33s
+77% [12 Packages 305 kB/1808 kB 17%]                                                                                                                                                    91.1 kB/s 1min 33s
+77% [12 Packages 421 kB/1808 kB 23%]                                                                                                                                                    91.1 kB/s 1min 32s
+77% [12 Packages 469 kB/1808 kB 26%]                                                                                                                                                    91.1 kB/s 1min 31s
+77% [12 Packages 491 kB/1808 kB 27%]                                                                                                                                                    91.1 kB/s 1min 31s
+77% [12 Packages 546 kB/1808 kB 30%]                                                                                                                                                    91.1 kB/s 1min 31s
+77% [12 Packages 589 kB/1808 kB 33%]                                                                                                                                                    91.1 kB/s 1min 30s
+77% [12 Packages 639 kB/1808 kB 35%]                                                                                                                                                    91.1 kB/s 1min 30s
+77% [12 Packages 680 kB/1808 kB 38%]                                                                                                                                                    91.6 kB/s 1min 29s
+78% [12 Packages 724 kB/1808 kB 40%]                                                                                                                                                    91.6 kB/s 1min 28s
+78% [12 Packages 782 kB/1808 kB 43%]                                                                                                                                                    91.6 kB/s 1min 28s
+78% [12 Packages 863 kB/1808 kB 48%]                                                                                                                                                    91.6 kB/s 1min 27s
+78% [12 Packages 896 kB/1808 kB 50%]                                                                                                                                                    91.6 kB/s 1min 26s
+78% [12 Packages 956 kB/1808 kB 53%]                                                                                                                                                    91.6 kB/s 1min 26s
+78% [12 Packages 994 kB/1808 kB 55%]                                                                                                                                                    91.6 kB/s 1min 25s
+78% [12 Packages 1007 kB/1808 kB 56%]                                                                                                                                                   91.6 kB/s 1min 25s
+78% [12 Packages 1051 kB/1808 kB 58%]                                                                                                                                                   91.6 kB/s 1min 25s
+78% [12 Packages 1100 kB/1808 kB 61%]                                                                                                                                                   91.6 kB/s 1min 24s
+78% [12 Packages 1132 kB/1808 kB 63%]                                                                                                                                                   91.6 kB/s 1min 24s
+78% [12 Packages 1132 kB/1808 kB 63%]                                                                                                                                                   91.6 kB/s 1min 24s
+79% [12 Packages 1255 kB/1808 kB 69%]                                                                                                                                                   95.5 kB/s 1min 19s
+79% [12 Packages 1279 kB/1808 kB 71%]                                                                                                                                                   95.5 kB/s 1min 19s
+79% [12 Packages 1323 kB/1808 kB 73%]                                                                                                                                                   95.5 kB/s 1min 18s
+79% [12 Packages 1334 kB/1808 kB 74%]                                                                                                                                                   95.5 kB/s 1min 18s
+79% [12 Packages 1419 kB/1808 kB 78%]                                                                                                                                                   95.5 kB/s 1min 17s
+79% [12 Packages 1419 kB/1808 kB 78%]                                                                                                                                                   95.5 kB/s 1min 17s
+79% [12 Packages 1485 kB/1808 kB 82%]                                                                                                                                                   95.5 kB/s 1min 17s
+79% [12 Packages 1553 kB/1808 kB 86%]                                                                                                                                                   95.5 kB/s 1min 16s
+79% [12 Packages 1587 kB/1808 kB 88%]                                                                                                                                                   95.5 kB/s 1min 16s
+80% [12 Packages 1613 kB/1808 kB 89%]                                                                                                                                                   95.5 kB/s 1min 15s
+80% [12 Packages 1673 kB/1808 kB 93%]                                                                                                                                                   95.5 kB/s 1min 15s
+80% [12 Packages 1748 kB/1808 kB 97%]                                                                                                                                                   95.5 kB/s 1min 14s
+80% [12 Packages 1758 kB/1808 kB 97%]                                                                                                                                                   83.7 kB/s 1min 24s
+80% [Waiting for headers]                                                                                                                                                               83.7 kB/s 1min 24s
+                                                                                                                                                                                                          
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [2050 kB]
+
+80% [13 Packages 3487 B/2050 kB 0%]                                                                                                                                                     83.7 kB/s 1min 24s
+80% [12 Packages store 0 B] [13 Packages 3487 B/2050 kB 0%]                                                                                                                             83.7 kB/s 1min 24s
+81% [13 Packages 7351 B/2050 kB 0%]                                                                                                                                                     83.7 kB/s 1min 23s
+81% [13 Packages 24.1 kB/2050 kB 1%]                                                                                                                                                    83.7 kB/s 1min 23s
+81% [13 Packages 80.2 kB/2050 kB 4%]                                                                                                                                                    83.7 kB/s 1min 23s
+81% [13 Packages 120 kB/2050 kB 6%]                                                                                                                                                     83.7 kB/s 1min 22s
+81% [13 Packages 195 kB/2050 kB 10%]                                                                                                                                                    83.7 kB/s 1min 21s
+81% [13 Packages 231 kB/2050 kB 11%]                                                                                                                                                    83.7 kB/s 1min 21s
+81% [13 Packages 259 kB/2050 kB 13%]                                                                                                                                                    83.7 kB/s 1min 20s
+81% [13 Packages 284 kB/2050 kB 14%]                                                                                                                                                    83.7 kB/s 1min 20s
+81% [13 Packages 353 kB/2050 kB 17%]                                                                                                                                                    83.7 kB/s 1min 19s
+81% [13 Packages 385 kB/2050 kB 19%]                                                                                                                                                    83.7 kB/s 1min 19s
+82% [13 Packages 434 kB/2050 kB 21%]                                                                                                                                                    83.7 kB/s 1min 18s
+82% [13 Packages 472 kB/2050 kB 23%]                                                                                                                                                    83.7 kB/s 1min 18s
+82% [13 Packages 517 kB/2050 kB 25%]                                                                                                                                                    88.9 kB/s 1min 13s
+82% [13 Packages 546 kB/2050 kB 27%]                                                                                                                                                    88.9 kB/s 1min 13s
+82% [13 Packages 570 kB/2050 kB 28%]                                                                                                                                                    88.9 kB/s 1min 12s
+82% [13 Packages 575 kB/2050 kB 28%]                                                                                                                                                    88.9 kB/s 1min 12s
+82% [13 Packages 662 kB/2050 kB 32%]                                                                                                                                                    88.9 kB/s 1min 11s
+82% [13 Packages 723 kB/2050 kB 35%]                                                                                                                                                    88.9 kB/s 1min 11s
+82% [13 Packages 740 kB/2050 kB 36%]                                                                                                                                                    88.9 kB/s 1min 10s
+82% [13 Packages 785 kB/2050 kB 38%]                                                                                                                                                    88.9 kB/s 1min 10s
+82% [13 Packages 799 kB/2050 kB 39%]                                                                                                                                                    88.9 kB/s 1min 10s
+82% [13 Packages 817 kB/2050 kB 40%]                                                                                                                                                     88.9 kB/s 1min 9s
+83% [13 Packages 862 kB/2050 kB 42%]                                                                                                                                                     88.9 kB/s 1min 9s
+83% [13 Packages 880 kB/2050 kB 43%]                                                                                                                                                     88.9 kB/s 1min 9s
+83% [13 Packages 943 kB/2050 kB 46%]                                                                                                                                                    70.8 kB/s 1min 26s
+83% [13 Packages 970 kB/2050 kB 47%]                                                                                                                                                    70.8 kB/s 1min 25s
+83% [13 Packages 1006 kB/2050 kB 49%]                                                                                                                                                   70.8 kB/s 1min 25s
+83% [13 Packages 1023 kB/2050 kB 50%]                                                                                                                                                   70.8 kB/s 1min 24s
+83% [13 Packages 1068 kB/2050 kB 52%]                                                                                                                                                   70.8 kB/s 1min 24s
+83% [13 Packages 1068 kB/2050 kB 52%]                                                                                                                                                   70.8 kB/s 1min 24s
+83% [13 Packages 1151 kB/2050 kB 56%]                                                                                                                                                   70.8 kB/s 1min 23s
+83% [13 Packages 1185 kB/2050 kB 58%]                                                                                                                                                   70.8 kB/s 1min 22s
+83% [13 Packages 1233 kB/2050 kB 60%]                                                                                                                                                   70.8 kB/s 1min 21s
+83% [13 Packages 1252 kB/2050 kB 61%]                                                                                                                                                   70.8 kB/s 1min 21s
+84% [13 Packages 1317 kB/2050 kB 64%]                                                                                                                                                   70.8 kB/s 1min 20s
+84% [13 Packages 1336 kB/2050 kB 65%]                                                                                                                                                   70.8 kB/s 1min 20s
+84% [13 Packages 1345 kB/2050 kB 66%]                                                                                                                                                   66.8 kB/s 1min 25s
+84% [13 Packages 1425 kB/2050 kB 70%]                                                                                                                                                   66.8 kB/s 1min 24s
+84% [13 Packages 1425 kB/2050 kB 70%]                                                                                                                                                   66.8 kB/s 1min 24s
+84% [13 Packages 1476 kB/2050 kB 72%]                                                                                                                                                   66.8 kB/s 1min 23s
+84% [13 Packages 1533 kB/2050 kB 75%]                                                                                                                                                   66.8 kB/s 1min 22s
+84% [13 Packages 1533 kB/2050 kB 75%]                                                                                                                                                   66.8 kB/s 1min 22s
+84% [13 Packages 1547 kB/2050 kB 75%]                                                                                                                                                   66.8 kB/s 1min 22s
+84% [13 Packages 1605 kB/2050 kB 78%]                                                                                                                                                   66.8 kB/s 1min 21s
+84% [13 Packages 1612 kB/2050 kB 79%]                                                                                                                                                   66.8 kB/s 1min 21s
+84% [13 Packages 1707 kB/2050 kB 83%]                                                                                                                                                   66.8 kB/s 1min 19s
+85% [13 Packages 1751 kB/2050 kB 85%]                                                                                                                                                   66.8 kB/s 1min 19s
+85% [13 Packages 1761 kB/2050 kB 86%]                                                                                                                                                   66.8 kB/s 1min 18s
+85% [13 Packages 1833 kB/2050 kB 89%]                                                                                                                                                    81.1 kB/s 1min 4s
+85% [13 Packages 1880 kB/2050 kB 92%]                                                                                                                                                    81.1 kB/s 1min 3s
+85% [13 Packages 1926 kB/2050 kB 94%]                                                                                                                                                    81.1 kB/s 1min 3s
+85% [13 Packages 1966 kB/2050 kB 96%]                                                                                                                                                    81.1 kB/s 1min 2s
+85% [13 Packages 1966 kB/2050 kB 96%]                                                                                                                                                    81.1 kB/s 1min 2s
+85% [Waiting for headers]                                                                                                                                                                81.1 kB/s 1min 1s
+                                                                                                                                                                                                          
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1942 kB]
+
+85% [14 Packages 2147 B/1942 kB 0%]                                                                                                                                                      81.1 kB/s 1min 1s
+85% [13 Packages store 0 B] [14 Packages 2147 B/1942 kB 0%]                                                                                                                              81.1 kB/s 1min 1s
+86% [14 Packages 2147 B/1942 kB 0%]                                                                                                                                                      81.1 kB/s 1min 1s
+86% [14 Packages 21.5 kB/1942 kB 1%]                                                                                                                                                     81.1 kB/s 1min 1s
+86% [14 Packages 92.1 kB/1942 kB 5%]                                                                                                                                                         81.1 kB/s 60s
+86% [14 Packages 127 kB/1942 kB 7%]                                                                                                                                                          81.1 kB/s 59s
+86% [14 Packages 140 kB/1942 kB 7%]                                                                                                                                                          81.1 kB/s 59s
+86% [14 Packages 200 kB/1942 kB 10%]                                                                                                                                                         81.1 kB/s 59s
+86% [14 Packages 239 kB/1942 kB 12%]                                                                                                                                                         81.1 kB/s 58s
+86% [14 Packages 271 kB/1942 kB 14%]                                                                                                                                                         81.1 kB/s 58s
+86% [14 Packages 271 kB/1942 kB 14%]                                                                                                                                                     76.9 kB/s 1min 1s
+87% [14 Packages 352 kB/1942 kB 18%]                                                                                                                                                         76.9 kB/s 60s
+87% [14 Packages 386 kB/1942 kB 20%]                                                                                                                                                         76.9 kB/s 59s
+87% [14 Packages 423 kB/1942 kB 22%]                                                                                                                                                         76.9 kB/s 59s
+87% [14 Packages 423 kB/1942 kB 22%]                                                                                                                                                         76.9 kB/s 59s
+87% [14 Packages 495 kB/1942 kB 25%]                                                                                                                                                         76.9 kB/s 58s
+87% [14 Packages 518 kB/1942 kB 27%]                                                                                                                                                         76.9 kB/s 58s
+87% [14 Packages 566 kB/1942 kB 29%]                                                                                                                                                         76.9 kB/s 57s
+87% [14 Packages 573 kB/1942 kB 29%]                                                                                                                                                         76.9 kB/s 57s
+87% [14 Packages 609 kB/1942 kB 31%]                                                                                                                                                         76.9 kB/s 56s
+87% [14 Packages 655 kB/1942 kB 34%]                                                                                                                                                         76.9 kB/s 56s
+87% [14 Packages 694 kB/1942 kB 36%]                                                                                                                                                         76.9 kB/s 55s
+87% [14 Packages 712 kB/1942 kB 37%]                                                                                                                                                         73.2 kB/s 58s
+88% [14 Packages 770 kB/1942 kB 40%]                                                                                                                                                         73.2 kB/s 57s
+88% [14 Packages 795 kB/1942 kB 41%]                                                                                                                                                         73.2 kB/s 57s
+88% [14 Packages 839 kB/1942 kB 43%]                                                                                                                                                         73.2 kB/s 56s
+88% [14 Packages 864 kB/1942 kB 44%]                                                                                                                                                         73.2 kB/s 56s
+88% [14 Packages 905 kB/1942 kB 47%]                                                                                                                                                         73.2 kB/s 55s
+88% [14 Packages 947 kB/1942 kB 49%]                                                                                                                                                         73.2 kB/s 55s
+88% [14 Packages 982 kB/1942 kB 51%]                                                                                                                                                         73.2 kB/s 54s
+88% [14 Packages 1012 kB/1942 kB 52%]                                                                                                                                                        73.2 kB/s 54s
+88% [14 Packages 1012 kB/1942 kB 52%]                                                                                                                                                        73.2 kB/s 54s
+88% [14 Packages 1061 kB/1942 kB 55%]                                                                                                                                                        73.2 kB/s 53s
+88% [14 Packages 1116 kB/1942 kB 57%]                                                                                                                                                        73.2 kB/s 52s
+88% [14 Packages 1170 kB/1942 kB 60%]                                                                                                                                                        76.2 kB/s 50s
+88% [14 Packages 1177 kB/1942 kB 61%]                                                                                                                                                        76.2 kB/s 50s
+89% [14 Packages 1241 kB/1942 kB 64%]                                                                                                                                                        76.2 kB/s 49s
+89% [14 Packages 1260 kB/1942 kB 65%]                                                                                                                                                        76.2 kB/s 48s
+89% [14 Packages 1276 kB/1942 kB 66%]                                                                                                                                                        76.2 kB/s 48s
+89% [14 Packages 1311 kB/1942 kB 67%]                                                                                                                                                        76.2 kB/s 48s
+89% [14 Packages 1343 kB/1942 kB 69%]                                                                                                                                                        76.2 kB/s 47s
+89% [14 Packages 1383 kB/1942 kB 71%]                                                                                                                                                        76.2 kB/s 47s
+89% [14 Packages 1403 kB/1942 kB 72%]                                                                                                                                                        76.2 kB/s 47s
+89% [14 Packages 1403 kB/1942 kB 72%]                                                                                                                                                        76.2 kB/s 47s
+89% [14 Packages 1455 kB/1942 kB 75%]                                                                                                                                                        76.2 kB/s 46s
+89% [14 Packages 1459 kB/1942 kB 75%]                                                                                                                                                        76.2 kB/s 46s
+89% [14 Packages 1459 kB/1942 kB 75%]                                                                                                                                                   47.9 kB/s 1min 13s
+89% [14 Packages 1544 kB/1942 kB 79%]                                                                                                                                                   47.9 kB/s 1min 11s
+89% [14 Packages 1586 kB/1942 kB 82%]                                                                                                                                                   47.9 kB/s 1min 10s
+89% [14 Packages 1607 kB/1942 kB 83%]                                                                                                                                                   47.9 kB/s 1min 10s
+90% [14 Packages 1633 kB/1942 kB 84%]                                                                                                                                                   47.9 kB/s 1min 10s
+90% [14 Packages 1661 kB/1942 kB 86%]                                                                                                                                                    47.9 kB/s 1min 9s
+90% [14 Packages 1696 kB/1942 kB 87%]                                                                                                                                                    47.9 kB/s 1min 8s
+90% [14 Packages 1729 kB/1942 kB 89%]                                                                                                                                                    47.9 kB/s 1min 8s
+90% [14 Packages 1738 kB/1942 kB 89%]                                                                                                                                                    47.9 kB/s 1min 7s
+90% [14 Packages 1786 kB/1942 kB 92%]                                                                                                                                                    47.9 kB/s 1min 6s
+90% [14 Packages 1806 kB/1942 kB 93%]                                                                                                                                                    47.9 kB/s 1min 6s
+90% [14 Packages 1855 kB/1942 kB 96%]                                                                                                                                                    47.9 kB/s 1min 5s
+90% [14 Packages 1890 kB/1942 kB 97%]                                                                                                                                                        71.7 kB/s 43s
+90% [14 Packages 1933 kB/1942 kB 100%]                                                                                                                                                       71.7 kB/s 42s
+90% [14 Packages 1942 kB/1942 kB 100%]                                                                                                                                                       71.7 kB/s 42s
+90% [Waiting for headers]                                                                                                                                                                    71.7 kB/s 42s
+                                                                                                                                                                                                          
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [35.9 kB]
+
+90% [15 Packages 1691 B/35.9 kB 5%]                                                                                                                                                          71.7 kB/s 42s
+90% [14 Packages store 0 B] [15 Packages 1691 B/35.9 kB 5%]                                                                                                                                  71.7 kB/s 42s
+91% [15 Packages 9248 B/35.9 kB 26%]                                                                                                                                                         71.7 kB/s 42s
+91% [Waiting for headers]                                                                                                                                                                    71.7 kB/s 41s
+                                                                                                                                                                                                          
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2925 kB]
+
+91% [16 Packages 6527 B/2925 kB 0%]                                                                                                                                                          71.7 kB/s 41s
+91% [15 Packages store 0 B] [16 Packages 6527 B/2925 kB 0%]                                                                                                                                  71.7 kB/s 41s
+91% [16 Packages 6527 B/2925 kB 0%]                                                                                                                                                          71.7 kB/s 41s
+92% [16 Packages 32.3 kB/2925 kB 1%]                                                                                                                                                         71.7 kB/s 41s
+92% [16 Packages 40.5 kB/2925 kB 1%]                                                                                                                                                         71.7 kB/s 41s
+92% [16 Packages 88.2 kB/2925 kB 3%]                                                                                                                                                         71.7 kB/s 40s
+92% [16 Packages 119 kB/2925 kB 4%]                                                                                                                                                          71.7 kB/s 40s
+92% [16 Packages 138 kB/2925 kB 5%]                                                                                                                                                          71.7 kB/s 40s
+92% [16 Packages 138 kB/2925 kB 5%]                                                                                                                                                          71.7 kB/s 40s
+92% [16 Packages 221 kB/2925 kB 8%]                                                                                                                                                          71.7 kB/s 38s
+92% [16 Packages 239 kB/2925 kB 8%]                                                                                                                                                          71.7 kB/s 38s
+92% [16 Packages 249 kB/2925 kB 9%]                                                                                                                                                          56.1 kB/s 49s
+92% [16 Packages 306 kB/2925 kB 10%]                                                                                                                                                         56.1 kB/s 48s
+92% [16 Packages 337 kB/2925 kB 12%]                                                                                                                                                         56.1 kB/s 47s
+92% [16 Packages 360 kB/2925 kB 12%]                                                                                                                                                         56.1 kB/s 47s
+92% [16 Packages 384 kB/2925 kB 13%]                                                                                                                                                         56.1 kB/s 46s
+92% [16 Packages 410 kB/2925 kB 14%]                                                                                                                                                         56.1 kB/s 46s
+93% [16 Packages 464 kB/2925 kB 16%]                                                                                                                                                         56.1 kB/s 45s
+93% [16 Packages 495 kB/2925 kB 17%]                                                                                                                                                         56.1 kB/s 44s
+93% [16 Packages 533 kB/2925 kB 18%]                                                                                                                                                         56.1 kB/s 44s
+93% [16 Packages 581 kB/2925 kB 20%]                                                                                                                                                         56.1 kB/s 43s
+93% [16 Packages 648 kB/2925 kB 22%]                                                                                                                                                         56.1 kB/s 42s
+93% [16 Packages 668 kB/2925 kB 23%]                                                                                                                                                         56.1 kB/s 41s
+93% [16 Packages 692 kB/2925 kB 24%]                                                                                                                                                         73.6 kB/s 31s
+93% [16 Packages 785 kB/2925 kB 27%]                                                                                                                                                         73.6 kB/s 30s
+93% [16 Packages 798 kB/2925 kB 27%]                                                                                                                                                         73.6 kB/s 30s
+93% [16 Packages 835 kB/2925 kB 29%]                                                                                                                                                         73.6 kB/s 29s
+94% [16 Packages 910 kB/2925 kB 31%]                                                                                                                                                         73.6 kB/s 28s
+94% [16 Packages 929 kB/2925 kB 32%]                                                                                                                                                         73.6 kB/s 28s
+94% [16 Packages 1003 kB/2925 kB 34%]                                                                                                                                                        73.6 kB/s 27s
+94% [16 Packages 1017 kB/2925 kB 35%]                                                                                                                                                        73.6 kB/s 27s
+94% [16 Packages 1058 kB/2925 kB 36%]                                                                                                                                                        73.6 kB/s 26s
+94% [16 Packages 1128 kB/2925 kB 39%]                                                                                                                                                        73.6 kB/s 25s
+94% [16 Packages 1179 kB/2925 kB 40%]                                                                                                                                                        73.6 kB/s 24s
+94% [16 Packages 1189 kB/2925 kB 41%]                                                                                                                                                        73.6 kB/s 24s
+94% [16 Packages 1232 kB/2925 kB 42%]                                                                                                                                                        89.6 kB/s 19s
+94% [16 Packages 1314 kB/2925 kB 45%]                                                                                                                                                        89.6 kB/s 18s
+95% [16 Packages 1343 kB/2925 kB 46%]                                                                                                                                                        89.6 kB/s 18s
+95% [16 Packages 1353 kB/2925 kB 46%]                                                                                                                                                        89.6 kB/s 18s
+95% [16 Packages 1435 kB/2925 kB 49%]                                                                                                                                                        89.6 kB/s 17s
+95% [16 Packages 1456 kB/2925 kB 50%]                                                                                                                                                        89.6 kB/s 17s
+95% [16 Packages 1456 kB/2925 kB 50%]                                                                                                                                                        89.6 kB/s 17s
+95% [16 Packages 1541 kB/2925 kB 53%]                                                                                                                                                        89.6 kB/s 16s
+95% [16 Packages 1573 kB/2925 kB 54%]                                                                                                                                                        89.6 kB/s 16s
+95% [16 Packages 1593 kB/2925 kB 54%]                                                                                                                                                        89.6 kB/s 15s
+95% [16 Packages 1602 kB/2925 kB 55%]                                                                                                                                                        89.6 kB/s 15s
+95% [16 Packages 1609 kB/2925 kB 55%]                                                                                                                                                        89.6 kB/s 15s
+95% [16 Packages 1683 kB/2925 kB 58%]                                                                                                                                                        74.9 kB/s 17s
+95% [16 Packages 1683 kB/2925 kB 58%]                                                                                                                                                        74.9 kB/s 17s
+95% [16 Packages 1763 kB/2925 kB 60%]                                                                                                                                                        74.9 kB/s 16s
+96% [16 Packages 1793 kB/2925 kB 61%]                                                                                                                                                        74.9 kB/s 16s
+96% [16 Packages 1814 kB/2925 kB 62%]                                                                                                                                                        74.9 kB/s 15s
+96% [16 Packages 1871 kB/2925 kB 64%]                                                                                                                                                        74.9 kB/s 15s
+96% [16 Packages 1904 kB/2925 kB 65%]                                                                                                                                                        74.9 kB/s 14s
+96% [16 Packages 1924 kB/2925 kB 66%]                                                                                                                                                        74.9 kB/s 14s
+96% [16 Packages 1987 kB/2925 kB 68%]                                                                                                                                                        74.9 kB/s 13s
+96% [16 Packages 2020 kB/2925 kB 69%]                                                                                                                                                        74.9 kB/s 13s
+96% [16 Packages 2069 kB/2925 kB 71%]                                                                                                                                                        74.9 kB/s 12s
+96% [16 Packages 2083 kB/2925 kB 71%]                                                                                                                                                        74.9 kB/s 12s
+96% [16 Packages 2139 kB/2925 kB 73%]                                                                                                                                                        75.8 kB/s 11s
+96% [16 Packages 2153 kB/2925 kB 74%]                                                                                                                                                        75.8 kB/s 11s
+97% [16 Packages 2231 kB/2925 kB 76%]                                                                                                                                                        75.8 kB/s 10s
+97% [16 Packages 2231 kB/2925 kB 76%]                                                                                                                                                        75.8 kB/s 10s
+97% [16 Packages 2318 kB/2925 kB 79%]                                                                                                                                                         75.8 kB/s 9s
+97% [16 Packages 2349 kB/2925 kB 80%]                                                                                                                                                         75.8 kB/s 8s
+97% [16 Packages 2390 kB/2925 kB 82%]                                                                                                                                                         75.8 kB/s 8s
+97% [16 Packages 2408 kB/2925 kB 82%]                                                                                                                                                         75.8 kB/s 7s
+97% [16 Packages 2476 kB/2925 kB 85%]                                                                                                                                                         75.8 kB/s 7s
+97% [16 Packages 2552 kB/2925 kB 87%]                                                                                                                                                         75.8 kB/s 6s
+97% [16 Packages 2596 kB/2925 kB 89%]                                                                                                                                                         75.8 kB/s 5s
+97% [16 Packages 2609 kB/2925 kB 89%]                                                                                                                                                         75.8 kB/s 5s
+98% [16 Packages 2698 kB/2925 kB 92%]                                                                                                                                                         92.9 kB/s 3s
+98% [16 Packages 2747 kB/2925 kB 94%]                                                                                                                                                         92.9 kB/s 2s
+98% [16 Packages 2772 kB/2925 kB 95%]                                                                                                                                                         92.9 kB/s 2s
+98% [16 Packages 2784 kB/2925 kB 95%]                                                                                                                                                         92.9 kB/s 2s
+98% [16 Packages 2917 kB/2925 kB 100%]                                                                                                                                                        92.9 kB/s 0s
+98% [Working]                                                                                                                                                                                 92.9 kB/s 0s
+98% [16 Packages store 0 B] [Connecting to archive.ubuntu.com]                                                                                                                                92.9 kB/s 0s
+99% [Connecting to archive.ubuntu.com]                                                                                                                                                        92.9 kB/s 0s
+99% [Connecting to archive.ubuntu.com]                                                                                                                                                        92.9 kB/s 0s
+99% [Connecting to archive.ubuntu.com (185.125.190.83)]                                                                                                                                       92.9 kB/s 0s
+99% [Waiting for headers]                                                                                                                                                                     92.9 kB/s 0s
+                                                                                                                                                                                                          
+Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [33.9 kB]
+
+99% [17 Packages 6253 B/33.9 kB 18%]                                                                                                                                                          92.9 kB/s 0s
+99% [Working]                                                                                                                                                                                 92.9 kB/s 0s
+99% [17 Packages store 0 B] [Waiting for headers]                                                                                                                                             92.9 kB/s 0s
+99% [Waiting for headers]                                                                                                                                                                     92.9 kB/s 0s
+                                                                                                                                                                                                          
+Get:18 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.4 kB]
+
+99% [18 Packages 2359 B/49.4 kB 5%]                                                                                                                                                           92.9 kB/s 0s
+99% [18 Packages 30.9 kB/49.4 kB 63%]                                                                                                                                                         92.9 kB/s 0s
+99% [18 Packages 34.8 kB/49.4 kB 70%]                                                                                                                                                         92.9 kB/s 0s
+99% [18 Packages 36.1 kB/49.4 kB 73%]                                                                                                                                                         49.5 kB/s 0s
+99% [18 Packages 36.1 kB/49.4 kB 73%]                                                                                                                                                         49.5 kB/s 0s
+99% [Working]                                                                                                                                                                                 49.5 kB/s 0s
+99% [18 Packages store 0 B]                                                                                                                                                                   49.5 kB/s 0s
+100% [Working]                                                                                                                                                                                49.5 kB/s 0s
+                                                                                                                                                                                                          
+Fetched 34.9 MB in 5min 58s (97.6 kB/s)
+
+Reading package lists... 0%
+
+Reading package lists... 0%
+
+Reading package lists... 0%
+
+Reading package lists... 5%
+
+Reading package lists... 5%
+
+Reading package lists... 56%
+
+Reading package lists... 56%
+
+Reading package lists... 57%
+
+Reading package lists... 57%
+
+Reading package lists... 58%
+
+Reading package lists... 58%
+
+Reading package lists... 64%
+
+Reading package lists... 64%
+
+Reading package lists... 71%
+
+Reading package lists... 71%
+
+Reading package lists... 78%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 86%
+
+Reading package lists... 86%
+
+Reading package lists... 90%
+
+Reading package lists... 90%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... Done
+
+[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# nano /usr/src/app/index.js
+[?2004l
+bash: nano: command not found
+[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# [Kapt-get -y install nano
+[?2004l
+
+Reading package lists... 0%
+
+Reading package lists... 0%
+
+Reading package lists... 0%
+
+Reading package lists... 5%
+
+Reading package lists... 5%
+
+Reading package lists... 56%
+
+Reading package lists... 56%
+
+Reading package lists... 57%
+
+Reading package lists... 57%
+
+Reading package lists... 58%
+
+Reading package lists... 58%
+
+Reading package lists... 64%
+
+Reading package lists... 64%
+
+Reading package lists... 71%
+
+Reading package lists... 71%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 80%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 81%
+
+Reading package lists... 86%
+
+Reading package lists... 86%
+
+Reading package lists... 90%
+
+Reading package lists... 90%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... 99%
+
+Reading package lists... Done
+
+
+Building dependency tree... 0%
+
+Building dependency tree... 0%
+
+Building dependency tree... 50%
+
+Building dependency tree... 50%
+
+Building dependency tree... Done
+
+
+Reading state information... 0% 
+
+Reading state information... 98%
+
+Reading state information... Done
+
+Suggested packages:
+  hunspell
+The following NEW packages will be installed:
+  nano
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 282 kB of archives.
+After this operation, 856 kB of additional disk space will be used.
+
+0% [Working]
+            
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 nano amd64 7.2-2ubuntu0.1 [282 kB]
+
+2% [1 nano 6198 B/282 kB 2%]
+4% [1 nano 15.3 kB/282 kB 5%]
+13% [1 nano 45.1 kB/282 kB 16%]
+24% [1 nano 85.4 kB/282 kB 30%]
+                               
+44% [1 nano 155 kB/282 kB 55%]
+54% [1 nano 191 kB/282 kB 68%]
+68% [1 nano 241 kB/282 kB 86%]
+79% [1 nano 279 kB/282 kB 99%]
+                              
+100% [Working]
+              
+Fetched 282 kB in 4s (66.9 kB/s)
+debconf: delaying package configuration, since apt-utils is not installed
+Selecting previously unselected package nano.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4381 files and directories currently installed.)
+Preparing to unpack .../nano_7.2-2ubuntu0.1_amd64.deb ...
+Unpacking nano (7.2-2ubuntu0.1) ...
+Setting up nano (7.2-2ubuntu0.1) ...
+update-alternatives: using /bin/nano to provide /usr/bin/editor (editor) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/editor.1.gz because associated file /usr/share/man/man1/nano.1.gz (of link group editor) doesn't exist
+update-alternatives: using /bin/nano to provide /usr/bin/pico (pico) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/pico.1.gz because associated file /usr/share/man/man1/nano.1.gz (of link group pico) doesn't exist
+[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# apt-get -y install nanonano /usr/src/app/index.js
+[?2004l
+[?2004h[?1049h[22;0;0t[1;24r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[22;95H(B[0;7m[ Reading... ](B[m[22;94H(B[0;7m[ Read 0 lines ](B[m[H(B[0;7m  GNU nano 7.2 [78b/usr/src/app/index.js [87b [1;202H(B[m
+[23d(B[0;7m^G(B[m Help[23;17H(B[0;7m^O(B[m Write Out    (B[0;7m^W(B[m Where Is     (B[0;7m^K(B[m Cut[23;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[23;113H(B[0;7mM-A(B[m Set Mark    (B[0;7mM-](B[m To Bracket  (B[0;7mM-Q(B[m Previous    (B[0;7m^B(B[m Back[23;177H(B[0;7m^Left(B[m Prev Word
+[24d(B[0;7m^X(B[m Exit[24;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[24;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[24;113H(B[0;7mM-6(B[m Copy[24;129H(B[0;7m^Q(B[m Where Was    (B[0;7mM-W(B[m Next[24;161H(B[0;7m^F(B[m Forward[177G(B[0;7m^Right(B[m Next Word
+[2d[?12l[?25h[?25l[1;116H(B[0;7m*[202G(B[m[?12l[?25h
+[2dc[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25hs[?25l[?12l[?25ho[?25l[?12l[?25hl[?25l[?12l[?25he[?25l[?12l[?25h.[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25hg[?25l[?12l[?25h([?25l[?12l[?25h"[?25l[?12l[?25hh[?25l[?12l[?25h [?25l[?12l[?25hH[?25l[?12l[?25he[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l
+[22d[K[?12l[?25h[2;18Ho[?25l[?12l[?25h[42m [49m(B[m[?25l[?12l[?25h w[?25l[?12l[?25ho[?25l[?12l[?25hr[?25l[?12l[?25hl[?25l[?12l[?25hd[?25l[?12l[?25h[2;13H(B[0;1m[35m"Hello world"[39m(B[m[?25l[?12l[?25h)[?25l
+[22d(B[0;7mSave modified buffer? [180b [23;1H Y(B[m Yes[K
+[24d(B[0;7m N(B[m No  [24;18H(B[0;7mC(B[m Cancel[K[22;23H[?12l[?25h[?25l
+[23d(B[0;7m^G(B[m Help[23;51H(B[0;7mM-D(B[m DOS Format[23;101H(B[0;7mM-A(B[m Append[23;151H(B[0;7mM-B(B[m Backup File
+[24d(B[0;7m^C(B[m Cancel[17G [8b[24;51H(B[0;7mM-M(B[m Mac Format[24;101H(B[0;7mM-P(B[m Prepend[24;151H(B[0;7m^T(B[m Browse
+[22d(B[0;7mFile Name to Write: /usr/src/app/index.js(B[m[?12l[?25h[?25l[22;94H[1K (B[0;7m[ Writing... ](B[m[K[1;116H(B[0;7m [202G(B[m[22;94H(B[0;7m[ Wrote 1 line ](B[m
+[J[24d[?12l[?25h[24;1H[?1049l[23;0;0t
+[?1l>[?2004l[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# [Knano    nano /usr/src/app/index.js
+[?2004l
+[?2004h[?1049h[22;0;0t[1;24r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[22;95H(B[0;7m[ Reading... ](B[m[22;101H(B[0;7m 1 line ](B[m[H(B[0;7m  GNU nano 7.2 [78b/usr/src/app/index.js [87b [1;202H(B[m
+[23d(B[0;7m^G(B[m Help[23;17H(B[0;7m^O(B[m Write Out    (B[0;7m^W(B[m Where Is     (B[0;7m^K(B[m Cut[23;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[23;113H(B[0;7mM-A(B[m Set Mark    (B[0;7mM-](B[m To Bracket  (B[0;7mM-Q(B[m Previous    (B[0;7m^B(B[m Back[23;177H(B[0;7m^Left(B[m Prev Word
+[24d(B[0;7m^X(B[m Exit[24;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[24;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[24;113H(B[0;7mM-6(B[m Copy[24;129H(B[0;7m^Q(B[m Where Was    (B[0;7mM-W(B[m Next[24;161H(B[0;7m^F(B[m Forward[177G(B[0;7m^Right(B[m Next Word
+[2dconsole.log((B[0;1m[35m"Hello world"[39m(B[m)
+[?12l[?25h[?25l[23;17H[34X[23;51H(B[0;7mM-D(B[m DOS Format [9b[81G[20X[23;101H(B[0;7mM-A(B[m Append[40X[23;151H(B[0;7mM-B(B[m Backup File[K[24;2H(B[0;7mC(B[m Cancel[17G[26X[24;49H  (B[0;7mM-M(B[m Mac Format [9b[81G[20X[24;101H(B[0;7mM-P(B[m Prepend [8b[24;129H[22X[24;151H(B[0;7m^T(B[m Browse[K
+[22d(B[0;7mFile Name to Write: /usr/src/app/index.js [160b [22;42H(B[m[?12l[?25h[?25l[22;94H[1K (B[0;7m[ Writing... ](B[m[K[1;202H[22;94H(B[0;7m[ Wrote 1 line ](B[m[23;17H(B[0;7m^O(B[m Write Out    (B[0;7m^W(B[m Where Is     (B[0;7m^K(B[m Cut [9b(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo [7b(B[0;7mM-A(B[m Set Mark    (B[0;7mM-](B[m To Bracket  (B[0;7mM-Q(B[m Previous    (B[0;7m^B(B[m Back[23;177H(B[0;7m^Left(B[m Prev Word[24;2H(B[0;7mX(B[m Exit  [17G(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste [7b(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo [7b(B[0;7mM-6(B[m Copy[24;129H(B[0;7m^Q(B[m Where Was    (B[0;7mM-W(B[m Next [7b(B[0;7m^F(B[m Forward[177G(B[0;7m^Right(B[m Next Word[?12l[?25h
+[2d[?25l[22d[J[24d[?12l[?25h[24;1H[?1049l[23;0;0t
+[?1l>[?2004l[?2004h]0;root@93b121aedae8: /root@93b121aedae8:/# [Kexit
+[?2004l
+exit
+[1m[7m%[27m[1m[0m                                                                                                                                                                                                          
+ 
+
+[0m[27m[24m[Jmacbook@MacBooks-MacBook-Pro part12-containers-applications % [K[?2004heexit[?2004l
+
+
+Script done on Sat Nov 29 18:54:05 2025
