@@ -44,6 +44,8 @@ singleRouter.get("/", async (req, res) => {
 
 /* PUT todo. */
 singleRouter.put("/", async (req, res) => {
+  const { text, done } = req.body;
+
   if (text !== undefined) req.todo.text = text;
   if (done !== undefined) req.todo.done = done;
 
