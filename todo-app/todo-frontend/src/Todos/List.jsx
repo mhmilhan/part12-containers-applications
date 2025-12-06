@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 import Todo from "./Todo";
 
 const TodoList = ({ todos, deleteTodo, completeTodo }) => {
+  console.log("TODOS TYPE:", typeof todos, todos);
   return (
     <>
       {todos
